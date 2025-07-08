@@ -30,32 +30,32 @@ export default function Header() {
       isScrolled ? "bg-gray-900/95 backdrop-blur-sm shadow-sm" : "bg-gray-900/90 backdrop-blur-sm"
     }`}>
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-16">
+        <div className="flex justify-between items-center h-20">
           <motion.div 
             className="flex items-center cursor-pointer"
             whileHover={{ scale: 1.05 }}
             onClick={() => scrollToSection("hero")}
           >
-            <Logo className="mr-3" />
-            <span className="font-playfair text-3xl font-bold text-white">Udyatt</span>
+            <Logo className="mr-4" size={48} />
+            <span className="font-playfair text-4xl font-bold text-white">Udyatt</span>
           </motion.div>
           
-          <div className="hidden md:flex items-center space-x-8">
+          <div className="hidden md:flex items-center space-x-10">
             <button 
               onClick={() => scrollToSection("services")}
-              className="text-white/80 hover:text-white transition-colors"
+              className="text-white/80 hover:text-white transition-colors text-lg font-medium"
             >
               Serviços
             </button>
             <button 
               onClick={() => scrollToSection("about")}
-              className="text-white/80 hover:text-white transition-colors"
+              className="text-white/80 hover:text-white transition-colors text-lg font-medium"
             >
               Por que escolher
             </button>
             <Button 
               onClick={() => scrollToSection("contact")}
-              className="bg-primary hover:bg-secondary text-white px-6 py-2 rounded-full transition-colors"
+              className="bg-primary hover:bg-secondary text-white px-8 py-3 rounded-full transition-colors text-lg font-medium"
             >
               Contato
             </Button>
@@ -79,23 +79,23 @@ export default function Header() {
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
-            className="md:hidden bg-gray-900 border-t border-gray-700 px-4 py-6 space-y-4"
+            className="md:hidden bg-gray-900 border-t border-gray-700 px-4 py-6 space-y-6"
           >
             <button 
               onClick={() => scrollToSection("services")}
-              className="block w-full text-left text-white/80 hover:text-white transition-colors py-2"
+              className="block w-full text-left text-white/80 hover:text-white transition-colors py-3 text-lg font-medium"
             >
               Serviços
             </button>
             <button 
               onClick={() => scrollToSection("about")}
-              className="block w-full text-left text-white/80 hover:text-white transition-colors py-2"
+              className="block w-full text-left text-white/80 hover:text-white transition-colors py-3 text-lg font-medium"
             >
               Por que escolher
             </button>
             <Button 
               onClick={() => scrollToSection("contact")}
-              className="w-full bg-primary hover:bg-secondary text-white"
+              className="w-full bg-primary hover:bg-secondary text-white py-3 text-lg font-medium"
             >
               Contato
             </Button>

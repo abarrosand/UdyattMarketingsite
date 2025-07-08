@@ -55,6 +55,7 @@ export default function Footer() {
             <ul className="space-y-2 text-gray-400">
               <li><button onClick={() => scrollToSection("about")} className="hover:text-white transition-colors">Por que escolher</button></li>
               <li><button onClick={() => scrollToSection("contact")} className="hover:text-white transition-colors">Contato</button></li>
+              <li><button className="hover:text-white transition-colors">Termos de Serviço</button></li>
               <li><button className="hover:text-white transition-colors">Política de Privacidade</button></li>
             </ul>
           </motion.div>
@@ -81,7 +82,11 @@ export default function Footer() {
           transition={{ duration: 0.6, delay: 0.4 }}
           viewport={{ once: true }}
         >
-          <p>&copy; 2024 Udyatt Marketing. Todos os direitos reservados.</p>
+          <div className="flex flex-col md:flex-row justify-center items-center space-y-2 md:space-y-0 md:space-x-8 mb-4">
+            <button className="hover:text-white transition-colors">Termos de Serviço</button>
+            <button className="hover:text-white transition-colors">Política de Privacidade</button>
+          </div>
+          <p>&copy; 2025 Udyatt Marketing. Todos os direitos reservados.</p>
         </motion.div>
       </div>
     </footer>

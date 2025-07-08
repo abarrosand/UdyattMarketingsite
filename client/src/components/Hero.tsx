@@ -14,7 +14,7 @@ export default function Hero() {
   return (
     <section 
       id="hero" 
-      className="relative min-h-screen flex items-center justify-center pt-16"
+      className="relative min-h-screen flex items-center justify-center pt-20"
     >
       <div className="absolute inset-0 bg-gradient-to-br from-black/60 to-gray-900/70"></div>
       <div 
