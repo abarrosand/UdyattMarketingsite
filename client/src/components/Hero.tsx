@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
 import { Calendar, ArrowRight } from "lucide-react";
+import pelourinhoImg from "@assets/pelourinho_1751992837668.jpg";
 
 export default function Hero() {
   const scrollToSection = (sectionId: string) => {
@@ -19,7 +20,7 @@ export default function Hero() {
       <div 
         className="absolute inset-0 bg-cover bg-center"
         style={{
-          backgroundImage: 'url(https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080)'
+          backgroundImage: `url(${pelourinhoImg})`
         }}
       />
       
@@ -30,8 +31,8 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
         >
-          Estratégias Premium de<br />
-          <span className="text-accent">Marketing Digital</span>
+          Estratégias de Marketing<br />
+          <span className="text-accent">com resultados reais</span>
         </motion.h1>
         
         <motion.p 
@@ -40,30 +41,22 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
         >
-          Transforme seu negócio com soluções exclusivas em ADS, Sales Training, Social Media e muito mais. 
+          Transforme seu negócio com soluções exclusivas em lead generation. 
           Resultados extraordinários para empresas visionárias.
         </motion.p>
         
         <motion.div 
-          className="flex flex-col sm:flex-row gap-4 justify-center"
+          className="flex justify-center"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.4 }}
         >
           <Button 
-            onClick={() => scrollToSection("contact")}
+            onClick={() => window.open("tel:+5571991717355", "_self")}
             className="bg-white text-primary px-8 py-4 rounded-full font-semibold hover:bg-accent transition-colors inline-flex items-center text-lg"
           >
             <Calendar className="mr-2" size={20} />
             Agende uma Consulta
-          </Button>
-          <Button 
-            onClick={() => scrollToSection("services")}
-            variant="outline"
-            className="border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-primary transition-colors text-lg"
-          >
-            Nossos Serviços
-            <ArrowRight className="ml-2" size={20} />
           </Button>
         </motion.div>
       </div>

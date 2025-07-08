@@ -37,7 +37,7 @@ export default function Header() {
             onClick={() => scrollToSection("hero")}
           >
             <Logo className="mr-3" />
-            <span className="font-playfair text-2xl font-semibold text-primary">Udyatt</span>
+            <span className="font-playfair text-3xl font-bold text-primary">Udyatt</span>
           </motion.div>
           
           <div className="hidden md:flex items-center space-x-8">
@@ -51,13 +51,7 @@ export default function Header() {
               onClick={() => scrollToSection("about")}
               className="text-foreground hover:text-primary transition-colors"
             >
-              Sobre
-            </button>
-            <button 
-              onClick={() => scrollToSection("testimonials")}
-              className="text-foreground hover:text-primary transition-colors"
-            >
-              Cases
+              Por que escolher
             </button>
             <Button 
               onClick={() => scrollToSection("contact")}
@@ -97,13 +91,7 @@ export default function Header() {
               onClick={() => scrollToSection("about")}
               className="block w-full text-left text-foreground hover:text-primary transition-colors py-2"
             >
-              Sobre
-            </button>
-            <button 
-              onClick={() => scrollToSection("testimonials")}
-              className="block w-full text-left text-foreground hover:text-primary transition-colors py-2"
-            >
-              Cases
+              Por que escolher
             </button>
             <Button 
               onClick={() => scrollToSection("contact")}

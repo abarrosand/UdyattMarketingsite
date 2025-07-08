@@ -24,7 +24,7 @@ export default function Footer() {
               <span className="font-playfair text-2xl font-semibold">Udyatt</span>
             </div>
             <p className="text-gray-400 leading-relaxed">
-              Estratégias premium de marketing digital para empresas visionárias.
+              Estratégias de marketing focadas em vendas e ROI para empresas visionárias.
             </p>
           </motion.div>
           
@@ -39,9 +39,9 @@ export default function Footer() {
               <li><button onClick={() => scrollToSection("services")} className="hover:text-white transition-colors">Gestão de ADS</button></li>
               <li><button onClick={() => scrollToSection("services")} className="hover:text-white transition-colors">Sales Training</button></li>
               <li><button onClick={() => scrollToSection("services")} className="hover:text-white transition-colors">Sales Funnels</button></li>
-              <li><button onClick={() => scrollToSection("services")} className="hover:text-white transition-colors">Sales Fluxes</button></li>
+              <li><button onClick={() => scrollToSection("services")} className="hover:text-white transition-colors">Lead Generation</button></li>
               <li><button onClick={() => scrollToSection("services")} className="hover:text-white transition-colors">Social Media</button></li>
-              <li><button onClick={() => scrollToSection("services")} className="hover:text-white transition-colors">Website Premium</button></li>
+              <li><button onClick={() => scrollToSection("services")} className="hover:text-white transition-colors">Website de Vendas</button></li>
             </ul>
           </motion.div>
           
@@ -53,8 +53,7 @@ export default function Footer() {
           >
             <h4 className="font-semibold text-lg mb-4">Empresa</h4>
             <ul className="space-y-2 text-gray-400">
-              <li><button onClick={() => scrollToSection("about")} className="hover:text-white transition-colors">Sobre Nós</button></li>
-              <li><button onClick={() => scrollToSection("testimonials")} className="hover:text-white transition-colors">Cases de Sucesso</button></li>
+              <li><button onClick={() => scrollToSection("about")} className="hover:text-white transition-colors">Por que escolher</button></li>
               <li><button onClick={() => scrollToSection("contact")} className="hover:text-white transition-colors">Contato</button></li>
               <li><button className="hover:text-white transition-colors">Política de Privacidade</button></li>
             </ul>

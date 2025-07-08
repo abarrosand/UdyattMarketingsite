@@ -2,7 +2,7 @@
 
 ## Overview
 
-This is a modern full-stack web application built with React and Express, featuring a premium marketing agency website (Udyatt Marketing) with a contact form system. The application uses TypeScript throughout and follows a monorepo structure with shared schemas and components.
+This is a modern full-stack web application built with React and Express, featuring a premium marketing agency website (Udyatt Marketing) focused on ROI-driven sales strategies. The application specializes in lead generation, ADS management, and sales optimization with a clean, professional design. It uses TypeScript throughout and follows a monorepo structure with shared schemas and components.
 
 ## System Architecture
 
@@ -44,11 +44,12 @@ This is a modern full-stack web application built with React and Express, featur
 - **Error Handling**: Centralized error middleware
 
 ### Frontend Components
-- **Page Structure**: Single-page application with smooth scrolling sections
-- **Form System**: Contact form with real-time validation
+- **Page Structure**: Single-page application with Hero, Services, Why Choose Us, and Contact sections
+- **Form System**: Contact form with real-time validation and sales-focused fields
 - **UI Library**: Complete shadcn/ui component library
 - **Responsive Design**: Mobile-first approach with Tailwind CSS
-- **Performance**: Lazy loading and optimized animations
+- **Performance**: Smooth animations with Framer Motion and optimized loading
+- **Branding**: Custom vector logo and Pelourinho background image
 
 ### Storage Layer
 - **Current**: In-memory storage implementation for development
@@ -112,6 +113,16 @@ This is a modern full-stack web application built with React and Express, featur
 ```
 Changelog:
 - July 08, 2025. Initial setup
+- July 08, 2025. Major redesign focused on sales and ROI:
+  * Updated hero section with ROI-focused messaging
+  * Replaced testimonials with "Why Choose Us" section
+  * Updated services to emphasize lead generation and sales
+  * Implemented custom vector logo based on brand identity
+  * Added Pelourinho background image for premium look
+  * Updated contact form with sales-focused fields
+  * Single call-to-action button that dials phone number
+  * Removed case studies and testimonials per user request
+  * Made design more professional and clean
 ```
 
 ## User Preferences

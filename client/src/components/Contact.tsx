@@ -85,10 +85,10 @@ export default function Contact() {
           viewport={{ once: true }}
         >
           <h2 className="font-playfair text-4xl md:text-5xl font-bold text-foreground mb-6">
-            Vamos Conversar sobre seu <span className="text-primary">Projeto</span>
+            Pronto para <span className="text-primary">Maximizar</span> seu ROI?
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Entre em contato e descubra como podemos transformar sua estratégia digital
+            Entre em contato e descubra como podemos acelerar suas vendas com estratégias comprovadas
           </p>
         </motion.div>
         
@@ -101,7 +101,7 @@ export default function Contact() {
             viewport={{ once: true }}
           >
             <h3 className="font-playfair text-2xl font-semibold mb-8 text-foreground">
-              Informações de Contato
+              Fale Conosco
             </h3>
             <div className="space-y-6">
               {contactInfo.map((info, index) => (
@@ -148,7 +148,7 @@ export default function Contact() {
             viewport={{ once: true }}
           >
             <h3 className="font-playfair text-2xl font-semibold mb-6 text-foreground">
-              Solicite uma Proposta
+              Receba uma Proposta Personalizada
             </h3>
             <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -234,10 +234,10 @@ export default function Contact() {
                     <SelectItem value="ads">Gestão de ADS</SelectItem>
                     <SelectItem value="training">Sales Training</SelectItem>
                     <SelectItem value="funnels">Sales Funnels</SelectItem>
-                    <SelectItem value="fluxes">Sales Fluxes</SelectItem>
+                    <SelectItem value="leadgen">Lead Generation</SelectItem>
                     <SelectItem value="social">Social Media</SelectItem>
-                    <SelectItem value="website">Website Premium</SelectItem>
-                    <SelectItem value="all">Todos os Serviços</SelectItem>
+                    <SelectItem value="website">Website de Vendas</SelectItem>
+                    <SelectItem value="all">Pacote Completo</SelectItem>
                   </SelectContent>
                 </Select>
                 {form.formState.errors.service && (
@@ -254,7 +254,7 @@ export default function Contact() {
                 <Textarea
                   id="message"
                   rows={4}
-                  placeholder="Conte-nos sobre seu projeto e objetivos..."
+                  placeholder="Descreva seus objetivos de vendas e faturamento atual..."
                   {...form.register("message")}
                   className="w-full"
                 />

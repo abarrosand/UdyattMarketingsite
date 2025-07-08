@@ -13,38 +13,38 @@ const services = [
   {
     icon: Megaphone,
     title: "Gestão de ADS",
-    description: "Campanhas premium no Google Ads, Meta e TikTok. Maximizamos seu ROI com estratégias data-driven e criativas impactantes.",
-    features: ["Google Ads Premium", "Meta Ads Avançado", "TikTok Ads Estratégico"]
+    description: "Campanhas estratégicas no Google Ads, Meta e TikTok focadas em ROI. Maximizamos conversões com targeting preciso e otimização contínua.",
+    features: ["Google Ads Otimizado", "Meta Ads Performance", "TikTok Ads Estratégico"]
   },
   {
     icon: GraduationCap,
     title: "Sales Training",
-    description: "Treinamentos exclusivos para transformar sua equipe em máquinas de vendas. Metodologias comprovadas e resultados mensuráveis.",
-    features: ["Metodologia Proprietária", "Coaching Individual", "Acompanhamento Contínuo"]
+    description: "Treinamentos para equipes de vendas com foco em conversão e fechamento. Metodologias comprovadas para maximizar resultados.",
+    features: ["Técnicas de Fechamento", "Processo de Vendas", "Métricas de Performance"]
   },
   {
     icon: Filter,
     title: "Sales Funnels",
-    description: "Funis de vendas otimizados que convertem visitantes em clientes fiéis. Automação inteligente e experiências personalizadas.",
-    features: ["Funis Automatizados", "CRM Integrado", "Analytics Avançado"]
+    description: "Funis de vendas otimizados para converter leads em clientes. Automação inteligente com foco em ROI e escalabilidade.",
+    features: ["Funis de Conversão", "Automação de Vendas", "Otimização de ROI"]
   },
   {
     icon: Zap,
-    title: "Sales Fluxes",
-    description: "Fluxos de vendas inteligentes que nutrem leads e aceleram conversões. Estratégias multicanal para resultados exponenciais.",
-    features: ["Automação Multicanal", "Segmentação Avançada", "Otimização Contínua"]
+    title: "Lead Generation",
+    description: "Estratégias avançadas para gerar leads qualificados. Campanhas multicanal com foco em prospects prontos para compra.",
+    features: ["Leads Qualificados", "Segmentação Avançada", "Nurturing Estratégico"]
   },
   {
     icon: Share2,
     title: "Social Media",
-    description: "Gestão premium de redes sociais com conteúdo estratégico e engajamento autêntico. Construa uma marca forte e influente.",
-    features: ["Conteúdo Estratégico", "Gestão de Comunidade", "Influencer Marketing"]
+    description: "Gestão estratégica de redes sociais focada em vendas. Conteúdo que engaja e converte seguidores em clientes.",
+    features: ["Conteúdo de Vendas", "Engajamento Estratégico", "Conversão Social"]
   },
   {
     icon: Globe,
-    title: "Website Premium",
-    description: "Websites de alta performance com design impecável e funcionalidades avançadas. Sua presença digital nunca foi tão poderosa.",
-    features: ["Design Responsivo", "SEO Otimizado", "Performance Máxima"]
+    title: "Website de Vendas",
+    description: "Landing pages e websites otimizados para conversão. Design focado em vendas com alta performance e experiência do usuário.",
+    features: ["Landing Pages", "Otimização de Conversão", "UX Focado em Vendas"]
   }
 ];
 
@@ -60,10 +60,10 @@ export default function Services() {
           viewport={{ once: true }}
         >
           <h2 className="font-playfair text-4xl md:text-5xl font-bold text-foreground mb-6">
-            Nossos <span className="text-primary">Serviços</span>
+            O que fazemos <span className="text-primary">por você</span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Soluções completas e personalizadas para elevar sua presença digital ao próximo nível
+            Soluções estratégicas focadas em vendas e ROI. Cada serviço é projetado para maximizar seus resultados comerciais.
           </p>
         </motion.div>
         
