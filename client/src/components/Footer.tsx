@@ -1,5 +1,6 @@
 import Logo from "./Logo";
 import { motion } from "framer-motion";
+import { Facebook, Instagram } from "lucide-react";
 
 export default function Footer() {
   const scrollToSection = (sectionId: string) => {
@@ -23,9 +24,27 @@ export default function Footer() {
               <Logo className="mr-3" />
               <span className="font-playfair text-2xl font-semibold">Udyatt</span>
             </div>
-            <p className="text-gray-400 leading-relaxed">
+            <p className="text-gray-400 leading-relaxed mb-6">
               Estratégias de marketing focadas em vendas e ROI para empresas visionárias.
             </p>
+            <div className="flex space-x-4">
+              <a 
+                href="https://www.facebook.com/udyattmarketing" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-gray-400 hover:text-white transition-colors p-2 rounded-full hover:bg-gray-800"
+              >
+                <Facebook size={24} />
+              </a>
+              <a 
+                href="https://www.instagram.com/udyatt" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-gray-400 hover:text-white transition-colors p-2 rounded-full hover:bg-gray-800"
+              >
+                <Instagram size={24} />
+              </a>
+            </div>
           </motion.div>
           
           <motion.div
@@ -67,10 +86,28 @@ export default function Footer() {
             viewport={{ once: true }}
           >
             <h4 className="font-semibold text-lg mb-4">Contato</h4>
-            <div className="space-y-2 text-gray-400">
+            <div className="space-y-2 text-gray-400 mb-6">
               <p>Contato@udyatt.com.br</p>
               <p>+55 71 99171-7355</p>
               <p>www.udyatt.com.br</p>
+            </div>
+            <div className="flex space-x-4">
+              <a 
+                href="https://www.facebook.com/udyattmarketing" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-gray-400 hover:text-white transition-colors p-2 rounded-full hover:bg-gray-800"
+              >
+                <Facebook size={20} />
+              </a>
+              <a 
+                href="https://www.instagram.com/udyatt" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-gray-400 hover:text-white transition-colors p-2 rounded-full hover:bg-gray-800"
+              >
+                <Instagram size={20} />
+              </a>
             </div>
           </motion.div>
         </div>
