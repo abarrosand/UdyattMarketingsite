@@ -26,7 +26,7 @@ export default function About() {
   ];
 
   return (
-    <section id="about" className="py-20 bg-accent">
+    <section id="about" className="py-20 bg-accent dark:bg-gray-800 transition-colors duration-500">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div 
           className="text-center mb-16"
@@ -47,7 +47,7 @@ export default function About() {
           {features.map((feature, index) => (
             <motion.div
               key={feature.title}
-              className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow"
+              className="bg-white dark:bg-gray-700 rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-500 hover:-translate-y-1 hover:scale-105"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: index * 0.1 }}

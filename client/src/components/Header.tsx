@@ -27,7 +27,7 @@ export default function Header() {
 
   return (
     <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-      isScrolled ? "bg-white/95 backdrop-blur-sm shadow-sm" : "bg-white/90 backdrop-blur-sm"
+      isScrolled ? "bg-gray-900/95 backdrop-blur-sm shadow-sm" : "bg-gray-900/90 backdrop-blur-sm"
     }`}>
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
@@ -37,19 +37,19 @@ export default function Header() {
             onClick={() => scrollToSection("hero")}
           >
             <Logo className="mr-3" />
-            <span className="font-playfair text-3xl font-bold text-primary">Udyatt</span>
+            <span className="font-playfair text-3xl font-bold text-white">Udyatt</span>
           </motion.div>
           
           <div className="hidden md:flex items-center space-x-8">
             <button 
               onClick={() => scrollToSection("services")}
-              className="text-foreground hover:text-primary transition-colors"
+              className="text-white/80 hover:text-white transition-colors"
             >
               Serviços
             </button>
             <button 
               onClick={() => scrollToSection("about")}
-              className="text-foreground hover:text-primary transition-colors"
+              className="text-white/80 hover:text-white transition-colors"
             >
               Por que escolher
             </button>
@@ -64,7 +64,7 @@ export default function Header() {
           <Button
             variant="ghost"
             size="sm"
-            className="md:hidden"
+            className="md:hidden text-white hover:text-white/80"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           >
             {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
@@ -79,17 +79,17 @@ export default function Header() {
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
-            className="md:hidden bg-white border-t border-gray-200 px-4 py-6 space-y-4"
+            className="md:hidden bg-gray-900 border-t border-gray-700 px-4 py-6 space-y-4"
           >
             <button 
               onClick={() => scrollToSection("services")}
-              className="block w-full text-left text-foreground hover:text-primary transition-colors py-2"
+              className="block w-full text-left text-white/80 hover:text-white transition-colors py-2"
             >
               Serviços
             </button>
             <button 
               onClick={() => scrollToSection("about")}
-              className="block w-full text-left text-foreground hover:text-primary transition-colors py-2"
+              className="block w-full text-left text-white/80 hover:text-white transition-colors py-2"
             >
               Por que escolher
             </button>
