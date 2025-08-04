@@ -49,13 +49,13 @@ export default function Header() {
             </button>
             <button 
               onClick={() => scrollToSection("about")}
-              className="text-red-900 hover:text-red-800 transition-colors text-lg font-medium"
+              className="hover:text-red-800 transition-colors text-lg font-medium text-[#7f1d1d]"
             >
               Por que escolher
             </button>
             <Button 
               onClick={() => scrollToSection("contact")}
-              className="bg-red-900 hover:bg-red-800 text-white px-8 py-3 rounded-full transition-colors text-lg font-medium"
+              className="inline-flex items-center justify-center gap-2 whitespace-nowrap ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0 h-10 hover:bg-red-800 text-white px-8 py-3 rounded-full transition-colors text-lg font-medium bg-[#7f1d1d]"
             >
               Contato
             </Button>
