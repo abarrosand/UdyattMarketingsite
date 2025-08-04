@@ -153,7 +153,7 @@ export default function Contact() {
             <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div>
-                  <Label htmlFor="name" className="text-sm font-medium text-foreground mb-2">
+                  <Label htmlFor="name" className="peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-sm font-medium mb-2 text-[#181818]">
                     Nome
                   </Label>
                   <Input
@@ -169,7 +169,7 @@ export default function Contact() {
                   )}
                 </div>
                 <div>
-                  <Label htmlFor="email" className="text-sm font-medium text-foreground mb-2">
+                  <Label htmlFor="email" className="peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-sm font-medium mb-2 text-[#181818]">
                     Email
                   </Label>
                   <Input
@@ -188,7 +188,7 @@ export default function Contact() {
               </div>
               
               <div>
-                <Label htmlFor="company" className="text-sm font-medium text-foreground mb-2">
+                <Label htmlFor="company" className="peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-sm font-medium mb-2 text-[#181818]">
                   Empresa
                 </Label>
                 <Input
@@ -205,7 +205,7 @@ export default function Contact() {
               </div>
               
               <div>
-                <Label htmlFor="phone" className="text-sm font-medium text-foreground mb-2">
+                <Label htmlFor="phone" className="peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-sm font-medium mb-2 text-[#181818]">
                   Telefone
                 </Label>
                 <Input
@@ -223,7 +223,7 @@ export default function Contact() {
               </div>
               
               <div>
-                <Label htmlFor="service" className="text-sm font-medium text-foreground mb-2">
+                <Label htmlFor="service" className="peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-sm font-medium mb-2 text-[#181818]">
                   Serviços de Interesse
                 </Label>
                 <Select onValueChange={(value) => form.setValue("service", value)}>
@@ -248,7 +248,7 @@ export default function Contact() {
               </div>
               
               <div>
-                <Label htmlFor="message" className="text-sm font-medium text-foreground mb-2">
+                <Label htmlFor="message" className="peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-sm font-medium mb-2 text-[#181818]">
                   Mensagem
                 </Label>
                 <Textarea
