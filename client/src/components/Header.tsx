@@ -27,7 +27,7 @@ export default function Header() {
 
   return (
     <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-      isScrolled ? "bg-black/95 backdrop-blur-sm shadow-sm" : "bg-black/90 backdrop-blur-sm"
+      isScrolled ? "bg-gray-800/95 backdrop-blur-sm shadow-sm" : "bg-gray-800/90 backdrop-blur-sm"
     }`}>
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
@@ -79,7 +79,7 @@ export default function Header() {
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
-            className="md:hidden bg-black border-t border-gray-700 px-4 py-6 space-y-6"
+            className="md:hidden bg-gray-800 border-t border-gray-700 px-4 py-6 space-y-6"
           >
             <button 
               onClick={() => scrollToSection("services")}
