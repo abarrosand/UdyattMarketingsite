@@ -27,7 +27,7 @@ export default function Header() {
 
   return (
     <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-      isScrolled ? "bg-black/95 backdrop-blur-sm shadow-sm" : "bg-black/90 backdrop-blur-sm"
+      isScrolled ? "bg-white/95 backdrop-blur-sm shadow-sm" : "bg-white/90 backdrop-blur-sm"
     }`}>
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
@@ -55,7 +55,7 @@ export default function Header() {
             </button>
             <Button 
               onClick={() => scrollToSection("contact")}
-              className="bg-primary hover:bg-secondary text-white px-8 py-3 rounded-full transition-colors text-lg font-medium"
+              className="bg-red-900 hover:bg-red-800 text-white px-8 py-3 rounded-full transition-colors text-lg font-medium"
             >
               Contato
             </Button>
@@ -79,7 +79,7 @@ export default function Header() {
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
-            className="md:hidden bg-black border-t border-gray-700 px-4 py-6 space-y-6"
+            className="md:hidden bg-white border-t border-gray-300 px-4 py-6 space-y-6"
           >
             <button 
               onClick={() => scrollToSection("services")}
@@ -95,7 +95,7 @@ export default function Header() {
             </button>
             <Button 
               onClick={() => scrollToSection("contact")}
-              className="w-full bg-primary hover:bg-secondary text-white py-3 text-lg font-medium"
+              className="w-full bg-red-900 hover:bg-red-800 text-white py-3 text-lg font-medium"
             >
               Contato
             </Button>
