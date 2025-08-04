@@ -37,7 +37,7 @@ export default function Header() {
             onClick={() => scrollToSection("hero")}
           >
             <Logo className="mr-4" size={48} />
-            <span className="font-playfair text-4xl font-bold text-white">Udyatt</span>
+            <span className="font-playfair text-4xl font-bold text-orange-500">Udyatt</span>
           </motion.div>
           
           <div className="hidden md:flex items-center space-x-10">
