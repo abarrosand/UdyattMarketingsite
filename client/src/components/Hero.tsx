@@ -25,9 +25,9 @@ export default function Hero() {
       <div className="absolute inset-0 bg-black/20"></div>
       
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <div className="h-32 md:h-40"></div>
+        <div className="h-48 md:h-56"></div>
         <motion.div 
-          className="flex justify-center mt-8"
+          className="flex justify-center mt-16"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
