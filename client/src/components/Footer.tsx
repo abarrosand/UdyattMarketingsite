@@ -22,7 +22,7 @@ export default function Footer() {
           >
             <div className="flex items-center mb-6">
               <Logo className="mr-3" />
-              <span className="font-playfair text-2xl font-semibold">Udyatt</span>
+              <span className="font-playfair text-2xl font-semibold text-red-900">Udyatt</span>
             </div>
             <p className="text-gray-400 leading-relaxed mb-6">
               Estratégias de marketing focadas em vendas e ROI para empresas visionárias.
