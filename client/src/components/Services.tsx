@@ -80,7 +80,7 @@ export default function Services() {
               <div className="bg-primary/10 rounded-full w-16 h-16 flex items-center justify-center mb-6 group-hover:bg-primary/20 transition-colors">
                 <service.icon className="text-2xl text-primary" size={32} />
               </div>
-              <h3 className="font-playfair text-2xl font-semibold mb-4 text-foreground">
+              <h3 className="font-playfair text-2xl font-semibold mb-4 text-[#7f1d1d]">
                 {service.title}
               </h3>
               <p className="text-muted-foreground mb-6">
