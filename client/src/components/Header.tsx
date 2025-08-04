@@ -43,7 +43,7 @@ export default function Header() {
           <div className="hidden md:flex items-center space-x-10">
             <button 
               onClick={() => scrollToSection("services")}
-              className="text-red-900 hover:text-red-800 transition-colors text-lg font-medium"
+              className="hover:text-red-800 transition-colors text-lg font-medium text-[#7f1d1d]"
             >
               Serviços
             </button>
