@@ -60,7 +60,7 @@ export default function Services() {
           viewport={{ once: true }}
         >
           <h2 className="font-playfair text-4xl md:text-5xl font-bold mb-6 text-[#171717]">
-            O que fazemos <span className="text-primary">por você</span>
+            O que fazemos <span className="text-[#7f1d1d]">por você</span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
             Soluções estratégicas focadas em vendas e ROI. Cada serviço é projetado para maximizar seus resultados comerciais.
