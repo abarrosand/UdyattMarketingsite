@@ -100,7 +100,7 @@ export default function Contact() {
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
           >
-            <h3 className="font-playfair text-2xl font-semibold mb-8 text-foreground">
+            <h3 className="font-playfair text-2xl font-semibold mb-8 text-[#181818]">
               Fale Conosco
             </h3>
             <div className="space-y-6">
