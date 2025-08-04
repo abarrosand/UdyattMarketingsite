@@ -35,7 +35,7 @@ export default function About() {
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
         >
-          <h2 className="font-playfair text-4xl md:text-5xl font-bold text-foreground mb-6">
+          <h2 className="font-playfair text-4xl md:text-5xl font-bold mb-6 text-[#181818]">
             Por que escolher a <span className="text-primary">Udyatt</span>?
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
