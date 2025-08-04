@@ -12,7 +12,7 @@ export default function Logo({ className = "", size = 40 }: LogoProps) {
       alt="Udyatt Marketing Logo"
       width={size} 
       height={size} 
-      className={className}
+      className="ml-[9px] mr-[9px]"
       style={{ objectFit: 'contain' }}
     />
   );
