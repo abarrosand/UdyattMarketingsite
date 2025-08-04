@@ -1,4 +1,4 @@
-import logoImg from "@assets/logo udyatt_1754340171827.png";
+import logoImg from "@assets/logo_udyatt-removebg-preview_1754341583884.png";
 
 interface LogoProps {
   className?: string;
