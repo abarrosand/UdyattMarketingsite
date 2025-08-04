@@ -65,7 +65,7 @@ export default function Contact() {
     {
       icon: Phone,
       title: "Telefone",
-      value: "+55 71 99171-7355"
+      value: "+55 11 5198-3821"
     },
     {
       icon: Globe,

@@ -88,7 +88,7 @@ export default function Footer() {
             <h4 className="font-semibold text-lg mb-4">Contato</h4>
             <div className="space-y-2 text-gray-400 mb-6">
               <p>Contato@udyatt.com.br</p>
-              <p>+55 71 99171-7355</p>
+              <p>+55 11 5198-3821</p>
               <p>www.udyatt.com.br</p>
             </div>
             <div className="flex space-x-4">

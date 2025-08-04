@@ -52,7 +52,7 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.4 }}
         >
           <Button 
-            onClick={() => window.open("tel:+5571991717355", "_self")}
+            onClick={() => window.open("tel:+551151983821", "_self")}
             className="bg-white text-primary px-8 py-4 rounded-full font-semibold hover:bg-accent transition-colors inline-flex items-center text-lg"
           >
             <Calendar className="mr-2" size={20} />
