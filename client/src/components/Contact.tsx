@@ -117,7 +117,7 @@ export default function Contact() {
                     <info.icon className="text-2xl text-primary" size={24} />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-foreground">{info.title}</h4>
+                    <h4 className="font-semibold text-[#181818]">{info.title}</h4>
                     <p className="text-muted-foreground">{info.value}</p>
                   </div>
                 </motion.div>
