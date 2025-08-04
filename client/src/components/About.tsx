@@ -53,7 +53,7 @@ export default function About() {
               transition={{ duration: 0.6, delay: index * 0.1 }}
               viewport={{ once: true }}
             >
-              <div className="bg-primary/10 rounded-full w-16 h-16 flex items-center justify-center mb-6">
+              <div className="bg-primary/10 rounded-full w-16 h-16 flex items-center justify-center mb-6 text-[#7f1d1d]">
                 <feature.icon className="text-primary" size={32} />
               </div>
               <h3 className="font-playfair text-2xl font-semibold mb-4 text-foreground">
