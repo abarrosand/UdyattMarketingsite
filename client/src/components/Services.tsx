@@ -59,7 +59,7 @@ export default function Services() {
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
         >
-          <h2 className="font-playfair text-4xl md:text-5xl font-bold text-foreground mb-6">
+          <h2 className="font-playfair text-4xl md:text-5xl font-bold mb-6 text-[#000000]">
             O que fazemos <span className="text-primary">por você</span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
