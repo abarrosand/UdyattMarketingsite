@@ -18,8 +18,8 @@ const services = [
   },
   {
     icon: GraduationCap,
-    title: "Sales Training",
-    description: "Treinamentos para equipes de vendas com foco em conversão e fechamento. Metodologias comprovadas para maximizar resultados.",
+    title: "Consultoria e Treinamento Comercial",
+    description: "Diagnóstico e estruturação da operação de vendas. Treinamos sua equipe para converter mais, com processos replicáveis e metas claras.",
     features: []
   },
   {
