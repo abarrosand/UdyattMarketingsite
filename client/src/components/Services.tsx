@@ -42,8 +42,8 @@ const services = [
   },
   {
     icon: Globe,
-    title: "Website de Vendas",
-    description: "Landing pages e websites otimizados para conversão. Design focado em vendas com alta performance e experiência do usuário.",
+    title: "Recorrência estratégica",
+    description: "Acompanhamento constante, com execução e ajustes contínuos orientados por feedbacks para maximizar todo o desempenho.",
     features: []
   }
 ];
