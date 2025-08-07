@@ -18,7 +18,7 @@ const services = [
   },
   {
     icon: GraduationCap,
-    title: "Consultoria e Treinamento Comercial",
+    title: "Treinamento comercial",
     description: "Diagnóstico e estruturação da operação de vendas. Treinamos sua equipe para converter mais, com processos replicáveis e metas claras.",
     features: []
   },
