@@ -14,7 +14,7 @@ const services = [
     icon: Megaphone,
     title: "Análise estratégica profunda",
     description: "Entramos na operação com olhar clínico e inteligência analítica. Mapeamos gargalos, perdas de oportunidade e pontos críticos que impedem o crescimento.",
-    features: []
+    features: ["TikTok Ads Estratégico"]
   },
   {
     icon: GraduationCap,
