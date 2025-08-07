@@ -36,8 +36,8 @@ const services = [
   },
   {
     icon: Share2,
-    title: "Social Media",
-    description: "Gestão estratégica de redes sociais focada em vendas. Conteúdo que engaja e converte seguidores em clientes.",
+    title: "Visual que vende",
+    description: "Criatividade estratégica que transforma ideias em resultados visuais impactantes. Desenvolvemos identidades visuais e campanhas criativas que conectam sua marca ao público-alvo.",
     features: ["Conteúdo de Vendas", "Engajamento Estratégico", "Conversão Social"]
   },
   {
