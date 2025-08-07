@@ -30,8 +30,8 @@ const services = [
   },
   {
     icon: Zap,
-    title: "Lead Generation",
-    description: "Estratégias avançadas para gerar leads qualificados. Campanhas multicanal com foco em prospects prontos para compra.",
+    title: "Anúncios qualificados",
+    description: "Nossa equipe projeta anúncios patrocinados que conectam seu produto ou serviço a pessoas realmente prontas para comprar.",
     features: []
   },
   {
