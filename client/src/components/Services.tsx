@@ -12,7 +12,7 @@ import {
 const services = [
   {
     icon: Megaphone,
-    title: "Gestão de ADS",
+    title: "Análise estratégica profunda",
     description: "Campanhas estratégicas no Google Ads, Meta e TikTok focadas em ROI. Maximizamos conversões com targeting preciso e otimização contínua.",
     features: ["Google Ads Otimizado", "Meta Ads Performance", "TikTok Ads Estratégico"]
   },
