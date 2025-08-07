@@ -38,13 +38,13 @@ const services = [
     icon: Share2,
     title: "Visual que vende",
     description: "Criatividade estratégica de designers e social media para desenvolver anúncios e posts que engajam, impactam e convertem seu público com precisão.",
-    features: ["Conteúdo de Vendas", "Engajamento Estratégico", "Conversão Social"]
+    features: []
   },
   {
     icon: Globe,
     title: "Website de Vendas",
     description: "Landing pages e websites otimizados para conversão. Design focado em vendas com alta performance e experiência do usuário.",
-    features: ["Landing Pages", "Otimização de Conversão", "UX Focado em Vendas"]
+    features: []
   }
 ];
 
