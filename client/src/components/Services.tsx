@@ -24,8 +24,8 @@ const services = [
   },
   {
     icon: Filter,
-    title: "Sales Funnels",
-    description: "Funis de vendas otimizados para converter leads em clientes. Automação inteligente com foco em ROI e escalabilidade.",
+    title: "Funis de vendas",
+    description: "Funis de vendas pensados para escalar resultados. Acompanhamos toda a jornada do cliente, da atração à fidelização. Mais vendas, menos desperdício.",
     features: ["Funis de Conversão", "Automação de Vendas", "Otimização de ROI"]
   },
   {
