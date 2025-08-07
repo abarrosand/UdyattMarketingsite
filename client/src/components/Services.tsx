@@ -26,13 +26,13 @@ const services = [
     icon: Filter,
     title: "Funis de vendas",
     description: "Funis de vendas pensados para escalar resultados. Acompanhamos toda a jornada do cliente, da atração à fidelização. Mais vendas, menos desperdício.",
-    features: ["Funis de Conversão", "Otimização de ROI"]
+    features: []
   },
   {
     icon: Zap,
     title: "Lead Generation",
     description: "Estratégias avançadas para gerar leads qualificados. Campanhas multicanal com foco em prospects prontos para compra.",
-    features: ["Leads Qualificados", "Segmentação Avançada", "Nurturing Estratégico"]
+    features: []
   },
   {
     icon: Share2,
