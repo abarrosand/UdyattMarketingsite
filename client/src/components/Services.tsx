@@ -14,13 +14,13 @@ const services = [
     icon: Megaphone,
     title: "Análise estratégica profunda",
     description: "Entramos na operação com olhar clínico e inteligência analítica. Mapeamos gargalos, perdas de oportunidade e pontos críticos que impedem o crescimento.",
-    features: ["TikTok Ads Estratégico"]
+    features: []
   },
   {
     icon: GraduationCap,
     title: "Sales Training",
     description: "Treinamentos para equipes de vendas com foco em conversão e fechamento. Metodologias comprovadas para maximizar resultados.",
-    features: ["Técnicas de Fechamento", "Processo de Vendas", "Métricas de Performance"]
+    features: []
   },
   {
     icon: Filter,
