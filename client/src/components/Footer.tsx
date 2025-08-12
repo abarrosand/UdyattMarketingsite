@@ -86,7 +86,7 @@ export default function Footer() {
                 <Instagram size={24} />
               </a>
               <a 
-                href="https://www.linkedin.com/company/udyatt" 
+                href="https://www.linkedin.com/in/udyatt" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="text-gray-600 hover:text-[#7f1d1d] transition-colors p-2 rounded-full hover:bg-gray-100"
