@@ -73,7 +73,7 @@ export default function Contact() {
             <img 
               src={contactImg} 
               alt="Maximize ROI" 
-              className="mx-auto rounded-2xl shadow-lg max-w-sm w-full h-48 object-cover"
+              className="mx-auto rounded-2xl shadow-lg max-w-lg w-full h-64 object-cover"
             />
           </div>
           <h2 className="font-playfair text-4xl md:text-5xl font-bold mb-6 text-[#181818]">
