@@ -12,6 +12,7 @@ import { useToast } from "@/hooks/use-toast";
 import { apiRequest } from "@/lib/queryClient";
 import { insertContactSubmissionSchema, type InsertContactSubmission } from "@shared/schema";
 import { Send, Loader2 } from "lucide-react";
+import contactImg from "@assets/AdobeStock_598623116_1755019430079.jpeg";
 
 export default function Contact() {
   const { toast } = useToast();
@@ -68,6 +69,13 @@ export default function Contact() {
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
         >
+          <div className="mb-8">
+            <img 
+              src={contactImg} 
+              alt="Maximize ROI" 
+              className="mx-auto rounded-2xl shadow-lg max-w-md w-full object-cover"
+            />
+          </div>
           <h2 className="font-playfair text-4xl md:text-5xl font-bold mb-6 text-[#181818]">
             Pronto para <span className="text-primary">Maximizar</span> seu ROI?
           </h2>
