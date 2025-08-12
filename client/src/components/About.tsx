@@ -5,8 +5,8 @@ export default function About() {
   const features = [
     {
       icon: Target,
-      title: "Posicionamento Estratégico",
-      description: "Identificamos o posicionamento ideal para maximizar conversões e ROI"
+      title: "Método estratégico",
+      description: "Aplicamos um método 100% imerso em vendas usando Exploração, Lapidação, Escala e Extração que garantirá aumento de receita e fluxo de caixa"
     },
     {
       icon: TrendingUp,
