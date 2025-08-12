@@ -57,8 +57,6 @@ export default function Contact() {
     setIsSubmitting(false);
   };
 
-
-
   return (
     <section id="contact" className="py-20 bg-accent dark:bg-gray-800 transition-colors duration-500 pl-[-5px] pr-[-5px] pt-[15px] pb-[15px]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

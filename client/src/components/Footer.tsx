@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Instagram, Linkedin, Mail, Phone } from "lucide-react";
+import { Instagram, Linkedin, Mail, Phone, MessageCircle } from "lucide-react";
 import Logo from "./Logo";
 
 export default function Footer() {
