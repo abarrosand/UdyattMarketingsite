@@ -20,7 +20,7 @@ export default function About() {
     },
     {
       icon: Zap,
-      title: "Maximização de ROI",
+      title: "Mais faturamento, mais lucro",
       description: "Otimização contínua para garantir o maior retorno sobre investimento"
     }
   ];
