@@ -21,7 +21,7 @@ export default function About() {
     {
       icon: Zap,
       title: "Mais faturamento, mais lucro",
-      description: "Otimização contínua para garantir o maior retorno sobre investimento"
+      description: "Nosso objetivo é simples: gerar mais vendas, aumentar seu faturamento e colocar dinheiro no seu bolso."
     }
   ];
 
