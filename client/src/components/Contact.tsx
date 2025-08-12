@@ -11,7 +11,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
 import { apiRequest } from "@/lib/queryClient";
 import { insertContactSubmissionSchema, type InsertContactSubmission } from "@shared/schema";
-import { Mail, Phone, Globe, Send, Loader2 } from "lucide-react";
+import { Send, Loader2 } from "lucide-react";
 
 export default function Contact() {
   const { toast } = useToast();
@@ -56,23 +56,7 @@ export default function Contact() {
     setIsSubmitting(false);
   };
 
-  const contactInfo = [
-    {
-      icon: Mail,
-      title: "Email",
-      value: "Contato@udyatt.com.br"
-    },
-    {
-      icon: Phone,
-      title: "Telefone",
-      value: "+55 11 5198-3821"
-    },
-    {
-      icon: Globe,
-      title: "Website",
-      value: "www.udyatt.com.br"
-    }
-  ];
+
 
   return (
     <section id="contact" className="py-20 bg-accent dark:bg-gray-800 transition-colors duration-500">
@@ -92,52 +76,8 @@ export default function Contact() {
           </p>
         </motion.div>
         
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
-          {/* Contact Information */}
-          <motion.div
-            initial={{ opacity: 0, x: -20 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.6 }}
-            viewport={{ once: true }}
-          >
-            <h3 className="font-playfair text-2xl font-semibold mb-8 text-[#181818]">
-              Fale Conosco
-            </h3>
-            <div className="space-y-6">
-              {contactInfo.map((info, index) => (
-                <motion.div
-                  key={info.title}
-                  className="flex items-center"
-                  initial={{ opacity: 0, x: -20 }}
-                  whileInView={{ opacity: 1, x: 0 }}
-                  transition={{ duration: 0.6, delay: index * 0.1 }}
-                  viewport={{ once: true }}
-                >
-                  <div className="bg-primary/10 rounded-full w-16 h-16 flex items-center justify-center mr-6">
-                    <info.icon className="text-2xl text-primary" size={24} />
-                  </div>
-                  <div>
-                    <h4 className="font-semibold text-[#181818]">{info.title}</h4>
-                    <p className="text-muted-foreground">{info.value}</p>
-                  </div>
-                </motion.div>
-              ))}
-            </div>
-            
-            <motion.div 
-              className="mt-12"
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.3 }}
-              viewport={{ once: true }}
-            >
-              <img 
-                src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=500" 
-                alt="Modern office technology setup" 
-                className="rounded-2xl shadow-lg w-full h-auto"
-              />
-            </motion.div>
-          </motion.div>
+        <div className="max-w-2xl mx-auto">
+          {/* Contact Form Only */}
 
           {/* Contact Form */}
           <motion.div
