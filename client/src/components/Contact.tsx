@@ -12,6 +12,7 @@ import { useToast } from "@/hooks/use-toast";
 import { apiRequest } from "@/lib/queryClient";
 import { insertContactSubmissionSchema, type InsertContactSubmission } from "@shared/schema";
 import { Send, Loader2 } from "lucide-react";
+import backgroundImg from "@assets/Orange and Black Minimalist Creative Brief Presentation_1754337801057.jpg";
 
 export default function Contact() {
   const { toast } = useToast();
@@ -61,6 +62,17 @@ export default function Contact() {
   return (
     <section id="contact" className="py-20 bg-accent dark:bg-gray-800 transition-colors duration-500">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Background Image Section */}
+        <div className="relative mb-16 rounded-2xl overflow-hidden">
+          <div 
+            className="h-64 bg-cover bg-center"
+            style={{
+              backgroundImage: `url(${backgroundImg})`
+            }}
+          />
+          <div className="absolute inset-0 bg-black/30"></div>
+        </div>
+        
         <motion.div 
           className="text-center mb-16"
           initial={{ opacity: 0, y: 20 }}
