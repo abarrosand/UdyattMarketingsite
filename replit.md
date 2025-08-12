@@ -32,24 +32,25 @@ This is a modern full-stack web application built with React and Express, featur
 ### Database Layer
 - **ORM**: Drizzle ORM with PostgreSQL dialect
 - **Database**: Neon serverless PostgreSQL
-- **Schema**: Centralized in `shared/schema.ts` with contact submissions table
+- **Schema**: Centralized in `shared/schema.ts` with contact submissions table (includes website field)
 - **Migrations**: Drizzle Kit for database migrations
 
 ### API Layer
 - **REST API**: Express.js with JSON middleware
 - **Endpoints**: 
-  - `POST /api/contact` - Contact form submission
+  - `POST /api/contact` - Contact form submission with website field
   - `GET /api/contact` - Get all submissions (admin)
 - **Validation**: Zod schemas for request/response validation
 - **Error Handling**: Centralized error middleware
 
 ### Frontend Components
 - **Page Structure**: Single-page application with Hero, Services, Why Choose Us, and Contact sections
-- **Form System**: Contact form with real-time validation and sales-focused fields
+- **Form System**: Contact form with company website collection and real-time validation
 - **UI Library**: Complete shadcn/ui component library
 - **Responsive Design**: Mobile-first approach with Tailwind CSS
 - **Performance**: Smooth animations with Framer Motion and optimized loading
-- **Branding**: Custom vector logo and Pelourinho background image
+- **Branding**: Custom vector logo, professional imagery, and strategic Portuguese messaging
+- **Social Media**: WhatsApp, Instagram, and LinkedIn integration with proper icons
 
 ### Storage Layer
 - **Current**: In-memory storage implementation for development
@@ -123,6 +124,19 @@ Changelog:
   * Single call-to-action button that dials phone number
   * Removed case studies and testimonials per user request
   * Made design more professional and clean
+
+- January 12, 2025. Final strategic positioning updates:
+  * Updated footer with comprehensive contact info (email + phone)
+  * Changed brand description to focus on sales consulting and revenue growth
+  * Updated About section with strategic Portuguese messaging:
+    - "Método estratégico" with 4-stage process (Exploração, Lapidação, Escala, Extração)
+    - "Estratégia sob medida" emphasizing custom solutions
+    - "Recompra Inteligente" focusing on customer lifetime value
+    - "Mais faturamento, mais lucro" with direct financial benefits
+  * Updated contact form to collect company website instead of service selection
+  * Changed WhatsApp icon to official logo with phone symbol
+  * Updated LinkedIn link to personal profile (linkedin.com/in/udyatt)
+  * Added professional image above contact section for visual impact
 ```
 
 ## User Preferences
