@@ -10,8 +10,8 @@ export default function About() {
     },
     {
       icon: TrendingUp,
-      title: "Targeting Avançado",
-      description: "Segmentação precisa para atingir seu público ideal no momento certo"
+      title: "Estratégia sob medida",
+      description: "Nada de fórmulas prontas. Diagnóstico, planejamento e o serviço que apresentamos é exclusivamente para o sua empresa."
     },
     {
       icon: Users,
