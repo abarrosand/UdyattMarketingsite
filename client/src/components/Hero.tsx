@@ -33,11 +33,11 @@ export default function Hero() {
           transition={{ duration: 0.8 }}
         >
           <Button 
-            onClick={() => window.open("tel:+551151983821", "_self")}
+            onClick={() => window.open("https://wa.link/0qopcx", "_blank")}
             className="bg-black text-white px-8 py-4 rounded-full font-semibold hover:bg-gray-800 transition-colors inline-flex items-center text-lg"
           >
             <Calendar className="mr-2" size={20} />
-            Falar com um Especialista
+            Falar com um especialista
           </Button>
         </motion.div>
       </div>
