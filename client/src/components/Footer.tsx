@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { MessageCircle, Instagram, Linkedin, Mail } from "lucide-react";
+import { MessageCircle, Instagram, Linkedin, Mail, Phone } from "lucide-react";
 import Logo from "./Logo";
 
 export default function Footer() {
@@ -20,7 +20,7 @@ export default function Footer() {
               <span className="font-playfair text-2xl font-semibold text-[#7f1d1d]">Udyatt</span>
             </div>
             <p className="text-gray-600 text-center md:text-left max-w-xs">
-              Estratégias de marketing focadas em vendas e ROI para empresas visionárias.
+              Assessoria de vendas e marketing focada em resultados e aumento de faturamento da sua empresa.
             </p>
           </motion.div>
 
@@ -33,14 +33,25 @@ export default function Footer() {
             viewport={{ once: true }}
           >
             <h4 className="font-semibold text-lg mb-4 text-[#181818]">Contato</h4>
-            <div className="flex items-center mb-4">
-              <Mail className="text-[#7f1d1d] mr-3" size={20} />
-              <a 
-                href="mailto:contato@udyatt.com.br" 
-                className="text-gray-600 hover:text-[#7f1d1d] transition-colors"
-              >
-                contato@udyatt.com.br
-              </a>
+            <div className="space-y-3">
+              <div className="flex items-center">
+                <Mail className="text-[#7f1d1d] mr-3" size={20} />
+                <a 
+                  href="mailto:contato@udyatt.com.br" 
+                  className="text-gray-600 hover:text-[#7f1d1d] transition-colors"
+                >
+                  contato@udyatt.com.br
+                </a>
+              </div>
+              <div className="flex items-center">
+                <Phone className="text-[#7f1d1d] mr-3" size={20} />
+                <a 
+                  href="tel:+551151983821" 
+                  className="text-gray-600 hover:text-[#7f1d1d] transition-colors"
+                >
+                  +55 11 5198-3821
+                </a>
+              </div>
             </div>
           </motion.div>
 
