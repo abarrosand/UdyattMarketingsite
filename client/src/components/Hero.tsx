@@ -48,8 +48,16 @@ export default function Hero() {
       {/* Mobile Version - Only visible on mobile */}
       <section 
         id="hero-mobile" 
-        className="md:hidden relative min-h-screen flex items-center justify-center pt-20 bg-gradient-to-br from-[#7f1d1d] to-[#581c0c]"
+        className="md:hidden relative min-h-screen flex items-center justify-center pt-20"
       >
+        <div 
+          className="absolute inset-0 bg-cover bg-center"
+          style={{
+            backgroundImage: `url(${backgroundImg})`
+          }}
+        />
+        <div className="absolute inset-0 bg-black/40"></div>
+        
         <div className="relative z-10 max-w-7xl mx-auto px-4 text-center">
           <motion.div 
             className="space-y-8"
