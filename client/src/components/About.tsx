@@ -15,8 +15,8 @@ export default function About() {
     },
     {
       icon: Users,
-      title: "Lead Generation",
-      description: "Estratégias comprovadas para gerar leads qualificados e prontos para venda"
+      title: "Recompra Inteligente",
+      description: "Não basta vender uma vez. Criamos um plano para que seus clientes voltem, comprem mais e se tornem defensores da sua marca."
     },
     {
       icon: Zap,
