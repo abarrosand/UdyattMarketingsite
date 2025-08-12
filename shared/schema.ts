@@ -8,7 +8,7 @@ export const contactSubmissions = pgTable("contact_submissions", {
   email: text("email").notNull(),
   company: text("company").notNull(),
   phone: text("phone").notNull(),
-  service: text("service").notNull(),
+  website: text("website").notNull(),
   message: text("message").notNull(),
   createdAt: timestamp("created_at").defaultNow().notNull(),
 });
@@ -18,14 +18,14 @@ export const insertContactSubmissionSchema = createInsertSchema(contactSubmissio
   email: true,
   company: true,
   phone: true,
-  service: true,
+  website: true,
   message: true,
 }).extend({
   email: z.string().email("Email inválido"),
   name: z.string().min(2, "Nome deve ter pelo menos 2 caracteres"),
   company: z.string().min(2, "Nome da empresa deve ter pelo menos 2 caracteres"),
   phone: z.string().min(10, "Telefone inválido"),
-  service: z.string().min(1, "Selecione um serviço"),
+  website: z.string().url("URL inválida").min(1, "Website é obrigatório"),
   message: z.string().min(10, "Mensagem deve ter pelo menos 10 caracteres"),
 });
 

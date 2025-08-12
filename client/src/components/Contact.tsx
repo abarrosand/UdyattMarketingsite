@@ -24,7 +24,7 @@ export default function Contact() {
       email: "",
       company: "",
       phone: "",
-      service: "",
+      website: "",
       message: ""
     }
   });
@@ -163,26 +163,19 @@ export default function Contact() {
               </div>
               
               <div>
-                <Label htmlFor="service" className="peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-sm font-medium mb-2 text-[#181818]">
-                  Serviços de Interesse
+                <Label htmlFor="website" className="peer-disabled:cursor-not-allowed peer-disabled:opacity-70 text-sm font-medium mb-2 text-[#181818]">
+                  Website da empresa
                 </Label>
-                <Select onValueChange={(value) => form.setValue("service", value)}>
-                  <SelectTrigger className="w-full">
-                    <SelectValue placeholder="Selecione um serviço" />
-                  </SelectTrigger>
-                  <SelectContent>
-                    <SelectItem value="ads">Gestão de ADS</SelectItem>
-                    <SelectItem value="training">Sales Training</SelectItem>
-                    <SelectItem value="funnels">Sales Funnels</SelectItem>
-                    <SelectItem value="leadgen">Lead Generation</SelectItem>
-                    <SelectItem value="social">Social Media</SelectItem>
-                    <SelectItem value="website">Website de Vendas</SelectItem>
-                    <SelectItem value="all">Pacote Completo</SelectItem>
-                  </SelectContent>
-                </Select>
-                {form.formState.errors.service && (
+                <Input
+                  id="website"
+                  type="url"
+                  placeholder="https://www.suaempresa.com.br"
+                  {...form.register("website")}
+                  className="w-full"
+                />
+                {form.formState.errors.website && (
                   <p className="text-destructive text-sm mt-1">
-                    {form.formState.errors.service.message}
+                    {form.formState.errors.website.message}
                   </p>
                 )}
               </div>
