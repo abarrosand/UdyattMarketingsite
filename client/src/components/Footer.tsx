@@ -63,7 +63,7 @@ export default function Footer() {
             transition={{ duration: 0.6, delay: 0.4 }}
             viewport={{ once: true }}
           >
-            <h4 className="font-semibold text-lg mb-4 text-[#181818]">Siga-nos</h4>
+            <h4 className="font-semibold text-lg mb-4 text-[#181818] ml-[35px] mr-[35px]">Siga-nos</h4>
             <div className="flex space-x-4 mb-6">
               <a 
                 href="https://wa.link/0qopcx" 
