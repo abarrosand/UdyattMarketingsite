@@ -16,7 +16,7 @@ export default function Hero() {
       {/* Desktop Version - Hidden on mobile */}
       <section 
         id="hero" 
-        className="hidden md:flex relative min-h-screen items-center justify-center pt-20"
+        className="hidden md:flex relative min-h-screen items-center justify-center pt-32"
       >
         <div 
           className="absolute inset-0 bg-cover bg-center"
@@ -28,27 +28,14 @@ export default function Hero() {
         
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <div className="h-48 md:h-56"></div>
-          <motion.div 
-            className="flex justify-center mt-16"
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8 }}
-          >
-            <Button 
-              onClick={() => window.open("https://wa.link/0qopcx", "_blank")}
-              className="bg-black text-white px-8 py-4 rounded-full font-semibold hover:bg-gray-800 transition-colors inline-flex items-center text-lg"
-            >
-              <Calendar className="mr-2" size={20} />
-              Falar com um especialista
-            </Button>
-          </motion.div>
+
         </div>
       </section>
 
       {/* Mobile Version - Only visible on mobile */}
       <section 
         id="hero-mobile" 
-        className="md:hidden relative min-h-screen flex items-center justify-center pt-20 bg-gradient-to-br from-[#7f1d1d] via-[#5a1a1a] to-[#2d0d0d]"
+        className="md:hidden relative min-h-screen flex items-center justify-center pt-24 bg-gradient-to-br from-[#7f1d1d] via-[#5a1a1a] to-[#2d0d0d]"
       >
         
         <div className="relative z-10 max-w-7xl mx-auto px-4 text-center">
