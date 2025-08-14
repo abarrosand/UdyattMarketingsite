@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
-import { Menu, X, Calendar } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import Logo from "./Logo";
 import { motion, AnimatePresence } from "framer-motion";
 
@@ -64,24 +64,10 @@ export default function Header() {
           <Button
             variant="ghost"
             size="sm"
-            className="md:hidden text-[#7f1d1d] hover:text-red-800"
+            className="md:hidden text-white hover:text-white/80"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           >
             {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
-          </Button>
-        </div>
-        
-        {/* Header tagline and CTA button */}
-        <div className="hidden md:block pb-4 text-center">
-          <p className="text-sm text-gray-600 mb-3">
-            Geramos crescimento sustentável através de estratégias personalizadas
-          </p>
-          <Button 
-            onClick={() => window.open("https://wa.link/0qopcx", "_blank")}
-            className="bg-[#7f1d1d] hover:bg-red-800 text-white px-6 py-2 rounded-full font-semibold transition-colors inline-flex items-center text-sm"
-          >
-            <Calendar className="mr-2" size={16} />
-            Falar com um especialista
           </Button>
         </div>
       </nav>
@@ -108,16 +94,9 @@ export default function Header() {
             </button>
             <Button 
               onClick={() => scrollToSection("contact")}
-              className="w-full bg-red-900 hover:bg-red-800 text-white py-3 text-lg font-medium mb-4"
+              className="w-full bg-red-900 hover:bg-red-800 text-white py-3 text-lg font-medium"
             >
               Contato
-            </Button>
-            <Button 
-              onClick={() => window.open("https://wa.link/0qopcx", "_blank")}
-              className="w-full bg-[#7f1d1d] hover:bg-red-800 text-white py-3 text-lg font-medium inline-flex items-center justify-center"
-            >
-              <Calendar className="mr-2" size={18} />
-              Falar com um especialista
             </Button>
           </motion.div>
         )}
