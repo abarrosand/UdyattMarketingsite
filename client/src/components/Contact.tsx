@@ -110,7 +110,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <p className="font-medium text-gray-900 dark:text-white">Telefone</p>
-                    <p className="text-gray-600 dark:text-gray-300">+55 (11) 5198-3821</p>
+                    <p className="text-gray-600 dark:text-gray-300">+55(11) 95936-3129</p>
                   </div>
                 </div>
               </div>
